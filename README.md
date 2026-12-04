@@ -56,4 +56,4 @@ Open http://127.0.0.1:4173.
 - Agentic testing workflows.
 - AI evaluation and observability using OpenTelemetry and Phoenix.
 
-**Built with:** Node.js, TypeScript, Playwright and Claude Code.
+**Built with:** Node.js, TypeScript, Playwright, Claude Code and MIT License.
