@@ -1,0 +1,27 @@
+{
+  "name": "qe-accelerator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Finds test-coverage gaps, has AI draft tests, and verifies each draft independently against synthetic faults.",
+  "type": "module",
+  "engines": { "node": ">=24 <26" },
+  "scripts": {
+    "test:integration": "playwright test --project=integration",
+    "test:integration:broken": "SIM_PROFILE=broken playwright test --project=integration",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "qe:preflight": "node qe-accelerator/cli.mjs preflight",
+    "qe:selftest": "node qe-accelerator/cli.mjs selftest",
+    "qe:freeze": "node qe-accelerator/cli.mjs freeze",
+    "qe:analyse": "node qe-accelerator/cli.mjs analyse",
+    "qe:gate": "node qe-accelerator/cli.mjs gate",
+    "qe:report": "node qe-accelerator/cli.mjs report",
+    "qe:ui": "node qe-accelerator/ui/server.mjs",
+    "qe:ui:verify": "node qe-accelerator/ui/verify.mjs",
+    "build:demo": "node qe-accelerator/ui/build-demo.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.58.2",
+    "@types/node": "22.19.15",
+    "typescript": "5.9.3"
+  }
+}

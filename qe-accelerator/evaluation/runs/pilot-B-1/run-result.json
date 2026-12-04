@@ -1,0 +1,70 @@
+{
+  "arm": "B",
+  "runId": "1",
+  "phase": "pilot",
+  "ran": true,
+  "sandboxOk": true,
+  "protectedAfterOk": true,
+  "draftsStaticRejected": 0,
+  "draftsExecuted": 6,
+  "accepted": 6,
+  "rejected": 0,
+  "claimedTests": 0,
+  "claimedButNotAccepted": 0,
+  "confirmedCodes": {
+    "dev": 7,
+    "heldout": 7,
+    "outOf": 7
+  },
+  "dev": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "heldout": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "attempts": 1,
+  "costUsd": 0.22378575,
+  "costEstimatedAnyCall": false,
+  "tokens": {
+    "input": 8,
+    "output": 8406,
+    "cacheRead": 21210,
+    "cacheCreate": 24349
+  },
+  "generationWallMs": 72858,
+  "gateWallMs": 178161,
+  "toolUse": {
+    "prohibitedAttempts": 0,
+    "prohibitedSucceeded": 0,
+    "permitted": 11
+  },
+  "humanReviewMinutes": null
+}

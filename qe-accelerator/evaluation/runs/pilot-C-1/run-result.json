@@ -1,0 +1,76 @@
+{
+  "arm": "C",
+  "runId": "1",
+  "phase": "pilot",
+  "ran": true,
+  "sandboxOk": true,
+  "protectedAfterOk": true,
+  "draftsStaticRejected": 0,
+  "draftsExecuted": 7,
+  "accepted": 7,
+  "rejected": 0,
+  "claimedTests": 7,
+  "claimedButNotAccepted": 0,
+  "confirmedCodes": {
+    "dev": 7,
+    "heldout": 7,
+    "outOf": 7
+  },
+  "dev": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "heldout": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "attempts": 1,
+  "costUsd": 0.23889195,
+  "costEstimatedAnyCall": false,
+  "tokens": {
+    "input": 10,
+    "output": 8146,
+    "cacheRead": 50344,
+    "cacheCreate": 27085
+  },
+  "generationWallMs": 54600,
+  "gateWallMs": 91685,
+  "toolUse": {
+    "prohibitedAttempts": 0,
+    "prohibitedSucceeded": 0,
+    "permitted": 13
+  },
+  "humanReviewMinutes": null,
+  "correction": {
+    "what": "claimedButNotAccepted was computed by comparing full paths in the manifest with accepted base file names, so every claim looked unaccepted.",
+    "correctedAt": "2026-11-30",
+    "method": "recomputed with base names; the 7 claimed files equal the 7 accepted files",
+    "codeFixed": "amendment A3"
+  }
+}

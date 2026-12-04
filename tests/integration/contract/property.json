@@ -1,0 +1,39 @@
+{
+  "property": "Kajuju Barn Suites & Café",
+  "description": "Fictional demo property. This is what the hotel has approved and expects guests to see on a simulated OTA. All rooms, rates and dates are invented.",
+  "currency": "KES",
+  "rooms": [
+    { "code": "GTR", "name": "Garden Twin Room", "inventory": 2, "maxOccupancy": 2 },
+    { "code": "LOFT", "name": "Loft Suite", "inventory": 1, "maxOccupancy": 3 }
+  ],
+  "ratePlans": [
+    { "code": "RO", "name": "Room Only", "mealPlan": "room_only" },
+    { "code": "BB", "name": "Bed and Breakfast", "mealPlan": "bed_and_breakfast" }
+  ],
+  "searches": [
+    {
+      "id": "midweek-2-adults",
+      "checkIn": "2027-03-02",
+      "checkOut": "2027-03-04",
+      "adults": 2,
+      "note": "Two midweek nights. One Garden Twin Room is already sold on 3 March, so only 1 is bookable for the stay.",
+      "expected": [
+        { "room": "GTR", "ratePlan": "RO", "available": 1, "totalPrice": 16000 },
+        { "room": "GTR", "ratePlan": "BB", "available": 1, "totalPrice": 19000 },
+        { "room": "LOFT", "ratePlan": "RO", "available": 1, "totalPrice": 28000 },
+        { "room": "LOFT", "ratePlan": "BB", "available": 1, "totalPrice": 32000 }
+      ]
+    },
+    {
+      "id": "weekend-3-adults",
+      "checkIn": "2027-03-05",
+      "checkOut": "2027-03-07",
+      "adults": 3,
+      "note": "Two weekend nights for three adults. Only the Loft Suite sleeps three, so the Garden Twin Room must not be offered.",
+      "expected": [
+        { "room": "LOFT", "ratePlan": "RO", "available": 1, "totalPrice": 32000 },
+        { "room": "LOFT", "ratePlan": "BB", "available": 1, "totalPrice": 36000 }
+      ]
+    }
+  ]
+}

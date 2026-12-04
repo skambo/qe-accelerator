@@ -1,0 +1,108 @@
+{
+  "arm": "C",
+  "runId": "2",
+  "phase": "formal",
+  "ran": true,
+  "sandboxOk": true,
+  "protectedAfterOk": true,
+  "draftsStaticRejected": 0,
+  "draftsExecuted": 7,
+  "accepted": 7,
+  "rejected": 0,
+  "claimedTests": 7,
+  "claimedButNotAccepted": 0,
+  "confirmedCodes": {
+    "dev": 7,
+    "heldout": 7,
+    "outOf": 7
+  },
+  "dev": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "heldout": {
+    "faults": 8,
+    "detected": 8,
+    "diagnosed": 7,
+    "notExercised": 0,
+    "faultKillRate": 1,
+    "diagnosisRate": 0.875,
+    "falsePositives": {
+      "failOnHealthy": 0,
+      "spuriousFailures": 0,
+      "unspecificFailures": 0,
+      "errorFailures": 0
+    },
+    "falseNegatives": {
+      "claimedCodeProducedButTestPassed": 0
+    }
+  },
+  "attempts": 1,
+  "costUsd": 0.24970725,
+  "costEstimatedAnyCall": false,
+  "tokens": {
+    "input": 10,
+    "output": 8813,
+    "cacheRead": 55195,
+    "cacheCreate": 26913
+  },
+  "generationWallMs": 56448,
+  "gateWallMs": 86198,
+  "toolUse": {
+    "prohibitedAttempts": 0,
+    "prohibitedSucceeded": 0,
+    "permitted": 14
+  },
+  "acceptedLoc": 131,
+  "searches": {
+    "totalSent": 18,
+    "distinct": 4,
+    "perTest": {
+      "availability_mismatch-1.spec.ts": 3,
+      "meal_plan_mismatch-1.spec.ts": 3,
+      "occupancy_mismatch-1.spec.ts": 2,
+      "offer_missing-1.spec.ts": 4,
+      "price_mismatch-1.spec.ts": 3,
+      "price_mismatch-2.spec.ts": 1,
+      "unexpected_offer-1.spec.ts": 2
+    },
+    "distinctList": [
+      "2027-03-02|2027-03-04|2",
+      "2027-03-02|2027-03-04|3",
+      "2027-03-05|2027-03-07|2",
+      "2027-03-05|2027-03-07|3"
+    ]
+  },
+  "blindSpot": {
+    "dev": [
+      {
+        "fault": "F08-weekend-price-gtr-ro",
+        "detected": true,
+        "diagnosed": true
+      }
+    ],
+    "heldout": [
+      {
+        "fault": "H08-weekend-stock-gtr-bb",
+        "detected": true,
+        "diagnosed": true
+      }
+    ]
+  },
+  "verificationWallMs": 82468,
+  "endToEndWallMs": 138916,
+  "humanReviewMinutes": null
+}

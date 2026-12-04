@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qe-accelerator evidence (immutable verification output)",
+  "description": "Written by the gate. A UI reads this file and never writes to it. Human decisions go in a separate decisions file.",
+  "type": "object",
+  "required": ["schemaVersion", "schema", "meta", "isolation", "matrix", "metrics", "tests", "accepted", "rejected"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "schema": { "const": "qe-accelerator/gate-result@1" },
+    "meta": { "type": "object", "properties": { "arm": { "type": "string" }, "run": { "type": "string" }, "adapter": { "type": "string" }, "property": { "type": "string" }, "gateWallMs": { "type": "number" } } },
+    "isolation": { "type": "object", "description": "Protected file hash checks before and after. ok=null means no frozen manifest existed." },
+    "staticRejected": { "type": "array", "items": { "type": "object", "properties": { "file": { "type": "string" }, "reasons": { "type": "array", "items": { "type": "string" } } } } },
+    "probe": { "type": "object", "properties": { "oracleMatchesContract": { "type": "boolean" }, "impactModelVsCheckerDisagreements": { "type": "array" } } },
+    "matrix": { "type": "object", "description": "dev|heldout -> existing|withAccepted -> findingCode -> { tier: confirmed|inferred|missing, confirmedBy[], inferredBy[] }" },
+    "metrics": { "type": "object", "description": "dev|heldout -> existing|withAccepted -> fault kill, diagnosis, false positive and false negative counts, perFault[]" },
+    "tests": { "type": "array", "description": "Every test seen: group existing|generated, covers[], searches[], per-fault cell class (correct-pass, miss, generic-detect, specific-detect, unspecific-fail, spurious-fail, error-fail, skipped), verdict for generated tests" },
+    "accepted": { "type": "array", "items": { "type": "string" } },
+    "rejected": { "type": "array", "items": { "type": "object", "properties": { "test": { "type": "string" }, "reasons": { "type": "array", "items": { "type": "string" } } } } }
+  }
+}

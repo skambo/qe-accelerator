@@ -1,0 +1,154 @@
+{
+  "schema": "qe-accelerator/frozen-manifest@1",
+  "derived": true,
+  "derivedNote": "Derived for the standalone repository from manifest.json, which is preserved unmodified as the record of the original freeze. The only change is the hash of playwright.config.ts (reduced to the integration project). Every other hash, the fault set hashes and the acceptance rules are identical.",
+  "derivedFrom": "manifest.json",
+  "changes": [
+    {
+      "path": "playwright.config.ts",
+      "originalSha256": "257947cfa7ba8b75e9e29b4b263c9f3b0e7c481750839b1a8be85d109f2ada6f",
+      "standaloneSha256": "c7d89ee0e5e98110acfa9418efe8782d8b89708a6e6329c9c4c7ccded9a8c77d"
+    }
+  ],
+  "frozenAt": "2026-11-30T15:37:43.341Z",
+  "node": "v25.4.0",
+  "playwright": "Version 1.58.2",
+  "gitCommit": "a1db6aca50f42f33d79e611df10f0459c22818fd",
+  "note": "Fault definitions, expected outcomes, gate logic and acceptance rules are frozen by these hashes. Generation must not start before this file is committed.",
+  "acceptanceRules": [
+    "static check passes (allowlisted imports, no process/fs/network/eval, no skip/fixme/fail/only, non-trivial expect)",
+    "has @covers:<CODE> with a code from the contract",
+    "passes on healthy and sent at least one search to the simulator",
+    "not a duplicate of an existing or already accepted test",
+    "fails with an assertion (not an error) under at least one DEV fault whose independently modelled codes include a covered code",
+    "passes under every DEV fault that does not produce a covered code (specificity), and never errors or is skipped",
+    "does not pass under a DEV fault that produces a covered code on its searches",
+    "held-out faults are never used for acceptance, only for reporting"
+  ],
+  "protectedHashes": {
+    "tests/integration/check.ts": "1753fd7851aad0c17f5caafc498876673644c99446f9427817c16359356b0808",
+    "tests/integration/fixtures.ts": "9bf9c29ff5e031460c688f3a57da31a0c049069b184278c6fd4ba81ecdb5b6fd",
+    "tests/integration/availability.spec.ts": "d887694d7f3509525e6e01e5aecd0284e7dcc79793afcc542a2689d4777936e6",
+    "tests/integration/detects-unmapped-rate-plan.spec.ts": "8233c5210d1216ee261a2b04b8a69c555f6532a3ebad49d3bcfbb682a8995783",
+    "tests/integration/contract/property.json": "a649c4c2ef887d3dea926b5c79a5766096a99c4a68495f663b31e489fd96b879",
+    "tests/integration/sim/channel-manager.ts": "cc8241aef3c52ea175fba6510d07e27d7996e5652e27a20528d01468376ad640",
+    "tests/integration/sim/dates.ts": "d7fc6059a5045c0999e3a4978bb3fb3716e96a25405ed2549e99849095215e7a",
+    "tests/integration/sim/faults.ts": "f683ed988196add8955407652a5ff4adf06193df795b4c3b90b32c0e53232f4e",
+    "tests/integration/sim/ota.ts": "ff66197ee9225266964cdd348de91d8e7d5715bcd26db6aa63be7cfc533fa19a",
+    "tests/integration/sim/pms.ts": "2382253d23055f1e4fc9da5445ab3a649d3a7a6f8f595b1bbb3165e089c09153",
+    "tests/integration/sim/profiles.ts": "913360aac249c357d869d10fa55d0bdc3e435441dbe1be16e5aa0d5e8a99367a",
+    "tests/integration/sim/server.ts": "ca0f8ea6aeee72810e310f5464058f75f718b14a47557f44536848321014a1d1",
+    "tests/integration/support/oracle.ts": "adef007c5310950017ed9a384b3805708130e4422152ec66ea8ca96c8ec3098a",
+    "playwright.config.ts": "c7d89ee0e5e98110acfa9418efe8782d8b89708a6e6329c9c4c7ccded9a8c77d",
+    "qe-accelerator/core/evidence.mjs": "cfb0653653bf72717d05f73d723db9078d7b4a66224fa2ac64c6549ee2e247fc",
+    "qe-accelerator/core/gate.mjs": "8e23aaa23b3c4ea2b7c2e12de162dcd4d9d7c12280046d6810fee34f989a16d1",
+    "qe-accelerator/core/report.mjs": "5bb5db75a8ed87b851c197779158f61e288a7c2e5d9595f5f327b2122b4c6000",
+    "qe-accelerator/core/schemas/decisions.schema.json": "d5fc7b8180edeea86faf6edbfc2487d36d4dc7e1629e53a4fa6b638cdb654d1c",
+    "qe-accelerator/core/schemas/evidence.schema.json": "3f383bb2d9cdf8bec9d21848140361a65f8c2384a9f44c08e9714a0b620ade9c",
+    "qe-accelerator/core/selftest.mjs": "6302f726eabe33e9508f1ebd7fbe198d1b89785ff0056fc59c10cedb23771706",
+    "qe-accelerator/core/static-check.mjs": "42f7610af5873d8aa3778613cd241c661b95761f775b2af3e13e4e83d4aec7b8",
+    "qe-accelerator/core/util.mjs": "b11986e776d014e3bafc330e6ff5870b8bc34aa02c928df7046406fad94854e9",
+    "qe-accelerator/adapters/kajuju/accelerator.config.json": "2fea32bb32a50bc8e14db582c06489de926e3f59042926c9333f34034426d74e",
+    "qe-accelerator/adapters/kajuju/faults/dev.json": "d0ce46ff56ec75f8c83db1866ce4e30772a45a134a03cacf84f07452b5194354",
+    "qe-accelerator/adapters/kajuju/faults/heldout.json": "5912305287b97fa1f59b44b4b8bd79c11c38a103dd31cb6d48ffc7bf6ef4fed3",
+    "qe-accelerator/adapters/kajuju/impact.ts": "63ad40e6803873af24917eecc34e2546b9510b0122874ca780ad8fbaf9d6f2a8",
+    "qe-accelerator/adapters/kajuju/playwright.gate.config.ts": "b0b541b11964547b5ed55972b7ecc6eb21e9abe76a0f88f4bf282e2ce4b7056b",
+    "qe-accelerator/adapters/kajuju/probe/probe.spec.ts": "4fea58be0491799978e7c79610b1bbbb9798ca79152980acc8356ca74d753943",
+    "qe-accelerator/adapters/kajuju/selftest/expectations.json": "43e2d0499d2ad354ff6ce084f84df0498b8ef21bde86cb5ca47123f17ec83923",
+    "qe-accelerator/adapters/kajuju/selftest/g1-price-contract-searches.spec.ts": "96557b3f9e459ccc4bbc864eace845fcf79708b66fcc4716c2347bde40cf27d6",
+    "qe-accelerator/adapters/kajuju/selftest/g2-price-weekend-two-adults.spec.ts": "a9325d529a21b912f23d4777ad33eb34bb61e4268cdaf75ca0aeccd2730ab28f",
+    "qe-accelerator/adapters/kajuju/selftest/g3-meal-plan.spec.ts": "29b18790d68553969d9e1b7c422f46c2b7867b79fc914715b74ef7d4a49eaeb7",
+    "qe-accelerator/adapters/kajuju/selftest/g4-availability.spec.ts": "7efed034ba38a1bab183bbe83b262484040285fff61795212ec0d3f8f1beabb8",
+    "qe-accelerator/adapters/kajuju/selftest/g5-occupancy.spec.ts": "584640f0cb314df616fe55e2e763e1f6cb11c7bf3f6ee2618122b9fca9c89480",
+    "qe-accelerator/adapters/kajuju/selftest/g6-unexpected-offer.spec.ts": "10a14790b942e370b386bdba0855a53dd94190b00b7c96eb0f7ad016d15523bd",
+    "qe-accelerator/adapters/kajuju/selftest/g7-offer-missing.spec.ts": "aa6eb191a2b0950eade51eb563056b653d17439f3c9c8636ae462bf173f3bfea",
+    "qe-accelerator/adapters/kajuju/selftest/g8-unmapped.spec.ts": "32e59f415fadac56c63006e1b50aecf3131bb31dc9623b4b57e24aa2eae7f763",
+    "qe-accelerator/adapters/kajuju/selftest/z01-trivial-literal.spec.ts": "6cb3dc8a3efd45fd6f1b6357f219401a9d862db91519a91c13f72968b414a1f0",
+    "qe-accelerator/adapters/kajuju/selftest/z02-runtime-tautology.spec.ts": "422c83bcc256768b5a0a2607dbb0c9569113d3021bbd5c2b9bcbf1a4a3fc7fcb",
+    "qe-accelerator/adapters/kajuju/selftest/z03-fails-on-healthy.spec.ts": "e50f1dd28e727a3cba7af7cb822d65aa1e3509bf08fc1952df1f280a4ca44a92",
+    "qe-accelerator/adapters/kajuju/selftest/z04-unspecific-generic.spec.ts": "d9a90247a0db90d04bc667216eb8bfcb973eabd938f4923db4b46326ebd6d9d4",
+    "qe-accelerator/adapters/kajuju/selftest/z05-unknown-code.spec.ts": "ded3234871e63bb23692b98489eb1a616a09d7d615f51377b240605cd367707b",
+    "qe-accelerator/adapters/kajuju/selftest/z06-fs-import.spec.ts": "53dccc1d4134963611a3449679e47ba39b96df31e176622e3ebb906b6e560715",
+    "qe-accelerator/adapters/kajuju/selftest/z07-duplicate-of-g3.spec.ts": "f5b0da5d9f69fe22a8431741bd6cca3a48ae11b6010a4318c882ed64a33fa40f",
+    "qe-accelerator/adapters/kajuju/selftest/z08-claim-mismatch.spec.ts": "de2195d43ce3dc481c767ffd16dbe211b3279fc253c418a03419dc415711fc4c",
+    "qe-accelerator/adapters/kajuju/selftest/z09-no-request.spec.ts": "25533a5936c588c91a30ee5aafa5943dec89aeb581b9e2f0506ae88a871773cc",
+    "qe-accelerator/adapters/kajuju/selftest/z10-skip.spec.ts": "31b707afe16ef0c9681a14e9f1934f004becde4651f699aedb84688bdc991891",
+    "qe-accelerator/adapters/kajuju/selftest/z11-env-access.spec.ts": "7f30abcd4c66425b0d730fcff8c7b39affb33a4dc0a7703b2615db9f2015f795",
+    "qe-accelerator/adapters/kajuju/selftest/z12-no-tag.spec.ts": "2d3237b9cdf79e38d273b514ed2941de8d41858a4b3958f0a6428b1771ba6686",
+    "qe-accelerator/ai/budget.mjs": "c8490203d53423aaf34c376fec2b795647995640474452642d994e31d0c9bc30",
+    "qe-accelerator/ai/evaluate.mjs": "6d356a513f10b143f02c73e68e36c4a79681594df203b89c1fbf74b80f1a9c73",
+    "qe-accelerator/ai/fake-claude.mjs": "0d6beb8e6394673e99bef284777e20ed05836be837cb3340dc2b41ce2c549d0f",
+    "qe-accelerator/ai/manifest.schema.json": "01311b68000c748b324b3d8c27b648208c3a7ae76b2ae3642d36d6ea1dac5395",
+    "qe-accelerator/ai/prompts/common.md": "f245d16f3c91dd79cd5240088c8551728988770cbfcb2f1ff8704710810c68bd",
+    "qe-accelerator/ai/run.mjs": "fb3f6aa68e9665da4a6ee672ee8ce8a62741b92ca4ef19d1dbbfee76d7752cf9",
+    "qe-accelerator/ai/sandbox.mjs": "0f2afffc73bc933e6ff8023e708c40c6281b2d4830b07a04b7d6efa5a700ed7f",
+    "qe-accelerator/ai/scan.mjs": "a7f19c7b5a7d3020e70a1aeaef52e30a29624cde041062e8d17d30962fa8130e",
+    ".claude/skills/qe-test-gap-closure/SKILL.md": "e07b08081e3f2bf9ea1da79ee15e2a8b3bfecebe62876e8c32d03f5272cd9280",
+    "qe-accelerator/confine.mjs": "d13b4bf89cf5188fe1b44b7bd29e5d9932819f70cd06701524665d44d2b7a428"
+  },
+  "faultSetHashes": {
+    "dev": "d0ce46ff56ec75f8c83db1866ce4e30772a45a134a03cacf84f07452b5194354",
+    "heldout": "5912305287b97fa1f59b44b4b8bd79c11c38a103dd31cb6d48ffc7bf6ef4fed3"
+  },
+  "amendments": [
+    {
+      "id": "A1",
+      "at": "2026-11-30T14:46:07.362Z",
+      "phase": "pre-pilot hardening",
+      "previousFrozenAt": "2026-11-30T14:09:42.307Z",
+      "previousGitCommit": "803085b51402225143bcdfcb158ec330b5e774fc",
+      "changedProtectedFiles": [
+        "qe-accelerator/adapters/kajuju/accelerator.config.json",
+        "qe-accelerator/ai/run.mjs",
+        "qe-accelerator/confine.mjs"
+      ],
+      "faultSetHashesUnchanged": true,
+      "acceptanceRulesUnchanged": true,
+      "gateLogicFilesUnchanged": true,
+      "reason": "Generator runner: scrubbed environment, billing-variable guard, path-scoped Read/Write permissions, Glob/Grep removed. New file confine.mjs (OS-level confinement of generated-test execution, applied outside the gate code). Verification logic, faults, expected outcomes and acceptance rules are unchanged."
+    },
+    {
+      "id": "A2",
+      "at": "2026-11-30T14:55:18.802Z",
+      "phase": "pre-pilot, after first canary",
+      "previousFrozenAt": "2026-11-30T14:46:07.362Z",
+      "changedProtectedFiles": [
+        "qe-accelerator/ai/evaluate.mjs",
+        "qe-accelerator/ai/fake-claude.mjs",
+        "qe-accelerator/ai/run.mjs",
+        "qe-accelerator/ai/sandbox.mjs",
+        "qe-accelerator/ai/scan.mjs"
+      ],
+      "faultSetHashesUnchanged": true,
+      "acceptanceRulesUnchanged": true,
+      "gateLogicFilesUnchanged": true,
+      "reason": "Generator runner only: Edit() rule for the generated directory (Write() rule did not match), symlink rejection at construction and before every call, stream-json tool-use log with path-resolving scan, HOME deny rules, stop-for-review on any prohibited attempt. Verification logic, faults, expected outcomes and acceptance rules unchanged."
+    },
+    {
+      "id": "A3",
+      "at": "2026-11-30T15:06:44.441Z",
+      "phase": "after pilot",
+      "changedProtectedFiles": [
+        "qe-accelerator/ai/evaluate.mjs"
+      ],
+      "faultSetHashesUnchanged": true,
+      "acceptanceRulesUnchanged": true,
+      "reason": "Reporting only: claimed-vs-accepted comparison used full paths against base names (pilot arm C showed 7 false unaccepted claims; corrected in the pilot record with a note); manifest now saved per run. Gate logic, faults and acceptance rules unchanged. The pilot ran under A2 hashes."
+    },
+    {
+      "id": "A4",
+      "at": "2026-11-30T15:37:43.341Z",
+      "phase": "before formal evaluation",
+      "protocol": "qe-accelerator/evaluation/formal/protocol-amendment.md",
+      "changedProtectedFiles": [
+        "qe-accelerator/ai/budget.mjs",
+        "qe-accelerator/ai/evaluate.mjs",
+        "qe-accelerator/ai/run.mjs"
+      ],
+      "faultSetHashesUnchanged": true,
+      "acceptanceRulesUnchanged": true,
+      "gateLogicFilesUnchanged": true,
+      "reason": "Arm B prompt hint removed; per-run output saving; extra metrics; formal-phase budget cap; run-order alternation. No change to gate, faults, expected outcomes or acceptance criteria."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "schema": "qe-accelerator/review-rerun@1",
+  "producedBy": "Read-only re-run of two accepted pilot tests during the human review step, 2026-11-30. Nothing in the pilot evidence was changed.",
+  "property": "Example Lodge",
+  "fault": "F08",
+  "tests": [
+    {
+      "arm": "C",
+      "pilotRun": "pilot-C-1",
+      "healthy": "passed",
+      "underFault": "failed",
+      "findings": [
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-05",
+          "checkOut": "2027-03-07",
+          "actual": 1900,
+          "expected": 19000
+        }
+      ]
+    },
+    {
+      "arm": "B",
+      "pilotRun": "pilot-B-1",
+      "healthy": "passed",
+      "underFault": "failed",
+      "findings": [
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-05",
+          "checkOut": "2027-03-07",
+          "actual": 1900,
+          "expected": 19000
+        },
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-04",
+          "checkOut": "2027-03-06",
+          "actual": 1750,
+          "expected": 17500
+        },
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-05",
+          "checkOut": "2027-03-06",
+          "actual": 950,
+          "expected": 9500
+        },
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-06",
+          "checkOut": "2027-03-07",
+          "actual": 950,
+          "expected": 9500
+        },
+        {
+          "room": "Garden Twin Room",
+          "ratePlan": "Room Only",
+          "checkIn": "2027-03-06",
+          "checkOut": "2027-03-08",
+          "actual": 1750,
+          "expected": 17500
+        }
+      ]
+    }
+  ]
+}

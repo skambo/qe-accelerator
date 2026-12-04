@@ -1,0 +1,15 @@
+I wrote seven spec files to `tests/integration/generated/`, covering all seven gaps, and returned the manifest. I haven't run any of them, and I had no way to here. I haven't confirmed that they pass against a healthy simulator or fail against the faults.
+
+Each test builds its expected offers with `searchFor` and calls `verifySearch`. It asserts that the findings filtered to its one tagged code are empty.
+
+- **`offer_missing-1`** covers `GAP-OFFER_MISSING` and sends all four searches. The room-unmapped fault (F02) shows on every one.
+- **`availability_mismatch-1`** covers `GAP-AVAILABILITY_MISMATCH` and sends all four searches. The overstated-stock fault (F05) shows on the midweek 2-adult stay.
+- **`price_mismatch-1`** covers `GAP-PRICE_MISMATCH`. It sends the midweek 2-adult, midweek 3-adult and weekend 3-adult searches, where the Loft price floor (F04) shows.
+- **`price_mismatch-2`** covers `BLIND-SPOT-01`. It sends only the weekend 2-adult search, which neither existing spec uses. It exposes the weekend price fault on Garden Twin Room Room Only (F08).
+- **`meal_plan_mismatch-1`** covers `GAP-MEAL_PLAN_MISMATCH` and sends all four searches. The wrong meal-plan label (F03) shows on the 2-adult searches.
+- **`occupancy_mismatch-1`** covers `GAP-OCCUPANCY_MISMATCH` and sends all four searches. The Loft occupancy fault (F06) shows on the 2-adult searches.
+- **`unexpected_offer-1`** covers `GAP-UNEXPECTED_OFFER` and sends all four searches. The ignored occupancy filter (F07) shows on the 3-adult searches.
+
+I used the four stay and party combinations from the matrix rather than inventing new dates. That way a fault I can't see has more chances to show up. Files are named with the underscored lowercase code, for example `offer_missing-1.spec.ts`.
+
+I skipped no gaps. I did not read the second existing spec, because I guessed its filename wrong. I relied on the matrix's `exercisedByExistingSuite` and `searchesThatWouldExposeIt` fields to choose the blind-spot search.

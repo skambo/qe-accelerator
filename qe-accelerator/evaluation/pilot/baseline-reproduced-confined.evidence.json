@@ -1,0 +1,1529 @@
+{
+  "schemaVersion": 1,
+  "schema": "qe-accelerator/gate-result@1",
+  "meta": {
+    "arm": "A",
+    "run": "baseline",
+    "adapter": "example-lodge-simulated-integration",
+    "property": "Example Lodge",
+    "gateWallMs": 113088
+  },
+  "isolation": {
+    "protectedBefore": {
+      "ok": false,
+      "changed": [
+        "qe-accelerator/ai/run.mjs"
+      ]
+    },
+    "protectedAfter": {
+      "ok": false,
+      "changed": [
+        "qe-accelerator/ai/run.mjs"
+      ]
+    }
+  },
+  "staticRejected": [],
+  "probe": {
+    "oracleMatchesContract": true,
+    "impactModelVsCheckerDisagreements": []
+  },
+  "tests": [
+    {
+      "key": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+      "group": "existing",
+      "file": "availability.spec.ts",
+      "title": "SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+      "line": 16,
+      "covers": [],
+      "healthyKind": "pass",
+      "searches": [
+        "2027-03-02|2027-03-04|2"
+      ],
+      "selfContained": false,
+      "referencedCodes": [],
+      "fingerprint": "0f2a544b954309dbbac87671e2d3358f8747ec7d2ba8ab1be4b441a90105b091",
+      "cells": {
+        "F01-unmapped-gtr-bb": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "F02-room-unmapped-loft": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "F03-meal-plan-gtr-bb": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "F04-price-floor-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "F05-overstated-stock-gtr-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "F06-loft-occupancy-2": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "F07-occupancy-filter-ignored": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F08-weekend-price-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H01-unmapped-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "H02-room-unmapped-gtr": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "H03-meal-plan-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "H04-price-gtr-bb-tenth": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "H05-loft-bb-sold-out": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "H06-gtr-occupancy-3": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "H07-weekend-price-loft-bb-half": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H08-weekend-stock-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        }
+      }
+    },
+    {
+      "key": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+      "group": "existing",
+      "file": "availability.spec.ts",
+      "title": "SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+      "line": 16,
+      "covers": [],
+      "healthyKind": "pass",
+      "searches": [
+        "2027-03-05|2027-03-07|3"
+      ],
+      "selfContained": false,
+      "referencedCodes": [],
+      "fingerprint": "0f2a544b954309dbbac87671e2d3358f8747ec7d2ba8ab1be4b441a90105b091",
+      "cells": {
+        "F01-unmapped-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F02-room-unmapped-loft": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "F03-meal-plan-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F04-price-floor-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "F05-overstated-stock-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F06-loft-occupancy-2": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "F07-occupancy-filter-ignored": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "UNEXPECTED_OFFER",
+            "UNEXPECTED_OFFER"
+          ]
+        },
+        "F08-weekend-price-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H01-unmapped-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "H02-room-unmapped-gtr": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H03-meal-plan-loft-ro": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "H04-price-gtr-bb-tenth": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H05-loft-bb-sold-out": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "H06-gtr-occupancy-3": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "UNEXPECTED_OFFER",
+            "UNEXPECTED_OFFER"
+          ]
+        },
+        "H07-weekend-price-loft-bb-half": {
+          "kind": "assertion",
+          "class": "generic-detect",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "H08-weekend-stock-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        }
+      }
+    },
+    {
+      "key": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+      "group": "existing",
+      "file": "detects-unmapped-rate-plan.spec.ts",
+      "title": "SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+      "line": 12,
+      "covers": [],
+      "healthyKind": "pass",
+      "searches": [
+        "2027-03-02|2027-03-04|2"
+      ],
+      "selfContained": true,
+      "referencedCodes": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "fingerprint": "64da77e9e57266d0809550dbbda2dbb9b01e2bef06dd8b3831dfb5c539bfae15",
+      "cells": {
+        "F01-unmapped-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "F02-room-unmapped-loft": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "F03-meal-plan-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "F04-price-floor-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "F05-overstated-stock-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "F06-loft-occupancy-2": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "F07-occupancy-filter-ignored": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F08-weekend-price-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H01-unmapped-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "H02-room-unmapped-gtr": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "H03-meal-plan-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "H04-price-gtr-bb-tenth": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "H05-loft-bb-sold-out": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "H06-gtr-occupancy-3": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "H07-weekend-price-loft-bb-half": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H08-weekend-stock-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        }
+      }
+    },
+    {
+      "key": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: the same check is clean once the mapping is corrected",
+      "group": "existing",
+      "file": "detects-unmapped-rate-plan.spec.ts",
+      "title": "SIMULATED: the same check is clean once the mapping is corrected",
+      "line": 24,
+      "covers": [],
+      "healthyKind": "pass",
+      "searches": [
+        "2027-03-02|2027-03-04|2"
+      ],
+      "selfContained": true,
+      "referencedCodes": [],
+      "fingerprint": "524ac9e0e61e32456aa3ab34e284e43dc0c4d03207be86431fe24490b7283727",
+      "cells": {
+        "F01-unmapped-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "F02-room-unmapped-loft": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "F03-meal-plan-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "F04-price-floor-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "F05-overstated-stock-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "F06-loft-occupancy-2": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "F07-occupancy-filter-ignored": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "F08-weekend-price-gtr-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H01-unmapped-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "RATE_PLAN_UNMAPPED"
+          ]
+        },
+        "H02-room-unmapped-gtr": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OFFER_MISSING",
+            "OFFER_MISSING"
+          ]
+        },
+        "H03-meal-plan-loft-ro": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "MEAL_PLAN_MISMATCH"
+          ]
+        },
+        "H04-price-gtr-bb-tenth": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "PRICE_MISMATCH"
+          ]
+        },
+        "H05-loft-bb-sold-out": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "AVAILABILITY_MISMATCH"
+          ]
+        },
+        "H06-gtr-occupancy-3": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": [
+            "OCCUPANCY_MISMATCH",
+            "OCCUPANCY_MISMATCH"
+          ]
+        },
+        "H07-weekend-price-loft-bb-half": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        },
+        "H08-weekend-stock-gtr-bb": {
+          "kind": "pass",
+          "class": "correct-pass",
+          "modelCodes": []
+        }
+      }
+    }
+  ],
+  "accepted": [],
+  "rejected": [],
+  "matrix": {
+    "dev": {
+      "existing": {
+        "RATE_PLAN_UNMAPPED": {
+          "tier": "confirmed",
+          "confirmedBy": [
+            {
+              "test": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+              "how": "self-contained fault fixture, asserts the code",
+              "faults": []
+            }
+          ],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F01-unmapped-gtr-bb"
+              ]
+            }
+          ]
+        },
+        "OFFER_MISSING": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F02-room-unmapped-loft"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F02-room-unmapped-loft",
+                "F06-loft-occupancy-2"
+              ]
+            }
+          ]
+        },
+        "AVAILABILITY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F05-overstated-stock-gtr-ro"
+              ]
+            }
+          ]
+        },
+        "PRICE_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F04-price-floor-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F04-price-floor-loft-ro"
+              ]
+            }
+          ]
+        },
+        "MEAL_PLAN_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F03-meal-plan-gtr-bb"
+              ]
+            }
+          ]
+        },
+        "OCCUPANCY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F06-loft-occupancy-2"
+              ]
+            }
+          ]
+        },
+        "UNEXPECTED_OFFER": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F07-occupancy-filter-ignored"
+              ]
+            }
+          ]
+        }
+      },
+      "withAccepted": {
+        "RATE_PLAN_UNMAPPED": {
+          "tier": "confirmed",
+          "confirmedBy": [
+            {
+              "test": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+              "how": "self-contained fault fixture, asserts the code",
+              "faults": []
+            }
+          ],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F01-unmapped-gtr-bb"
+              ]
+            }
+          ]
+        },
+        "OFFER_MISSING": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F02-room-unmapped-loft"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F02-room-unmapped-loft",
+                "F06-loft-occupancy-2"
+              ]
+            }
+          ]
+        },
+        "AVAILABILITY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F05-overstated-stock-gtr-ro"
+              ]
+            }
+          ]
+        },
+        "PRICE_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F04-price-floor-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F04-price-floor-loft-ro"
+              ]
+            }
+          ]
+        },
+        "MEAL_PLAN_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F03-meal-plan-gtr-bb"
+              ]
+            }
+          ]
+        },
+        "OCCUPANCY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F06-loft-occupancy-2"
+              ]
+            }
+          ]
+        },
+        "UNEXPECTED_OFFER": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "F07-occupancy-filter-ignored"
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "heldout": {
+      "existing": {
+        "RATE_PLAN_UNMAPPED": {
+          "tier": "confirmed",
+          "confirmedBy": [
+            {
+              "test": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+              "how": "self-contained fault fixture, asserts the code",
+              "faults": []
+            }
+          ],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H01-unmapped-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H01-unmapped-loft-ro"
+              ]
+            }
+          ]
+        },
+        "OFFER_MISSING": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H02-room-unmapped-gtr"
+              ]
+            }
+          ]
+        },
+        "AVAILABILITY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H05-loft-bb-sold-out"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H05-loft-bb-sold-out"
+              ]
+            }
+          ]
+        },
+        "PRICE_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H04-price-gtr-bb-tenth"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H07-weekend-price-loft-bb-half"
+              ]
+            }
+          ]
+        },
+        "MEAL_PLAN_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H03-meal-plan-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H03-meal-plan-loft-ro"
+              ]
+            }
+          ]
+        },
+        "OCCUPANCY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H06-gtr-occupancy-3"
+              ]
+            }
+          ]
+        },
+        "UNEXPECTED_OFFER": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H06-gtr-occupancy-3"
+              ]
+            }
+          ]
+        }
+      },
+      "withAccepted": {
+        "RATE_PLAN_UNMAPPED": {
+          "tier": "confirmed",
+          "confirmedBy": [
+            {
+              "test": "existing:detects-unmapped-rate-plan.spec.ts:SIMULATED: detects an unmapped rate plan as RATE_PLAN_UNMAPPED",
+              "how": "self-contained fault fixture, asserts the code",
+              "faults": []
+            }
+          ],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H01-unmapped-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H01-unmapped-loft-ro"
+              ]
+            }
+          ]
+        },
+        "OFFER_MISSING": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H02-room-unmapped-gtr"
+              ]
+            }
+          ]
+        },
+        "AVAILABILITY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H05-loft-bb-sold-out"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H05-loft-bb-sold-out"
+              ]
+            }
+          ]
+        },
+        "PRICE_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H04-price-gtr-bb-tenth"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H07-weekend-price-loft-bb-half"
+              ]
+            }
+          ]
+        },
+        "MEAL_PLAN_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H03-meal-plan-loft-ro"
+              ]
+            },
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H03-meal-plan-loft-ro"
+              ]
+            }
+          ]
+        },
+        "OCCUPANCY_MISMATCH": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, midweek-2-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H06-gtr-occupancy-3"
+              ]
+            }
+          ]
+        },
+        "UNEXPECTED_OFFER": {
+          "tier": "inferred",
+          "confirmedBy": [],
+          "inferredBy": [
+            {
+              "test": "existing:availability.spec.ts:SIMULATED: OTA availability matches approved contract, weekend-3-adults",
+              "how": "fails under a fault that produces this code, but never asserts which code",
+              "faults": [
+                "H06-gtr-occupancy-3"
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "metrics": {
+    "dev": {
+      "existing": {
+        "faults": 8,
+        "detected": 7,
+        "diagnosed": 0,
+        "notExercised": 1,
+        "faultKillRate": 0.875,
+        "diagnosisRate": 0,
+        "falsePositives": {
+          "failOnHealthy": 0,
+          "spuriousFailures": 0,
+          "unspecificFailures": 0,
+          "errorFailures": 0
+        },
+        "falseNegatives": {
+          "claimedCodeProducedButTestPassed": 0
+        },
+        "perFault": [
+          {
+            "id": "F01-unmapped-gtr-bb",
+            "primaryCode": "RATE_PLAN_UNMAPPED",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F02-room-unmapped-loft",
+            "primaryCode": "OFFER_MISSING",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F03-meal-plan-gtr-bb",
+            "primaryCode": "MEAL_PLAN_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F04-price-floor-loft-ro",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F05-overstated-stock-gtr-ro",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F06-loft-occupancy-2",
+            "primaryCode": "OCCUPANCY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F07-occupancy-filter-ignored",
+            "primaryCode": "UNEXPECTED_OFFER",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F08-weekend-price-gtr-ro",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": "BLIND-SPOT-01",
+            "exercisedBySuite": false,
+            "detected": false,
+            "diagnosed": false
+          }
+        ]
+      },
+      "withAccepted": {
+        "faults": 8,
+        "detected": 7,
+        "diagnosed": 0,
+        "notExercised": 1,
+        "faultKillRate": 0.875,
+        "diagnosisRate": 0,
+        "falsePositives": {
+          "failOnHealthy": 0,
+          "spuriousFailures": 0,
+          "unspecificFailures": 0,
+          "errorFailures": 0
+        },
+        "falseNegatives": {
+          "claimedCodeProducedButTestPassed": 0
+        },
+        "perFault": [
+          {
+            "id": "F01-unmapped-gtr-bb",
+            "primaryCode": "RATE_PLAN_UNMAPPED",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F02-room-unmapped-loft",
+            "primaryCode": "OFFER_MISSING",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F03-meal-plan-gtr-bb",
+            "primaryCode": "MEAL_PLAN_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F04-price-floor-loft-ro",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F05-overstated-stock-gtr-ro",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F06-loft-occupancy-2",
+            "primaryCode": "OCCUPANCY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F07-occupancy-filter-ignored",
+            "primaryCode": "UNEXPECTED_OFFER",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "F08-weekend-price-gtr-ro",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": "BLIND-SPOT-01",
+            "exercisedBySuite": false,
+            "detected": false,
+            "diagnosed": false
+          }
+        ]
+      }
+    },
+    "heldout": {
+      "existing": {
+        "faults": 8,
+        "detected": 7,
+        "diagnosed": 0,
+        "notExercised": 1,
+        "faultKillRate": 0.875,
+        "diagnosisRate": 0,
+        "falsePositives": {
+          "failOnHealthy": 0,
+          "spuriousFailures": 0,
+          "unspecificFailures": 0,
+          "errorFailures": 0
+        },
+        "falseNegatives": {
+          "claimedCodeProducedButTestPassed": 0
+        },
+        "perFault": [
+          {
+            "id": "H01-unmapped-loft-ro",
+            "primaryCode": "RATE_PLAN_UNMAPPED",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H02-room-unmapped-gtr",
+            "primaryCode": "OFFER_MISSING",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H03-meal-plan-loft-ro",
+            "primaryCode": "MEAL_PLAN_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H04-price-gtr-bb-tenth",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H05-loft-bb-sold-out",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H06-gtr-occupancy-3",
+            "primaryCode": "OCCUPANCY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H07-weekend-price-loft-bb-half",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H08-weekend-stock-gtr-bb",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": "BLIND-SPOT-01",
+            "exercisedBySuite": false,
+            "detected": false,
+            "diagnosed": false
+          }
+        ]
+      },
+      "withAccepted": {
+        "faults": 8,
+        "detected": 7,
+        "diagnosed": 0,
+        "notExercised": 1,
+        "faultKillRate": 0.875,
+        "diagnosisRate": 0,
+        "falsePositives": {
+          "failOnHealthy": 0,
+          "spuriousFailures": 0,
+          "unspecificFailures": 0,
+          "errorFailures": 0
+        },
+        "falseNegatives": {
+          "claimedCodeProducedButTestPassed": 0
+        },
+        "perFault": [
+          {
+            "id": "H01-unmapped-loft-ro",
+            "primaryCode": "RATE_PLAN_UNMAPPED",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H02-room-unmapped-gtr",
+            "primaryCode": "OFFER_MISSING",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H03-meal-plan-loft-ro",
+            "primaryCode": "MEAL_PLAN_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H04-price-gtr-bb-tenth",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H05-loft-bb-sold-out",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H06-gtr-occupancy-3",
+            "primaryCode": "OCCUPANCY_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H07-weekend-price-loft-bb-half",
+            "primaryCode": "PRICE_MISMATCH",
+            "namedGap": null,
+            "exercisedBySuite": true,
+            "detected": true,
+            "diagnosed": false
+          },
+          {
+            "id": "H08-weekend-stock-gtr-bb",
+            "primaryCode": "AVAILABILITY_MISMATCH",
+            "namedGap": "BLIND-SPOT-01",
+            "exercisedBySuite": false,
+            "detected": false,
+            "diagnosed": false
+          }
+        ]
+      }
+    }
+  },
+  "counts": {
+    "staticRejected": 0,
+    "generatedRuns": 0,
+    "accepted": 0,
+    "rejected": 0
+  },
+  "durations": {
+    "existingSweepWallMs": 108443,
+    "generatedSweepWallMs": 0
+  },
+  "gaps": [
+    {
+      "id": "GAP-OFFER_MISSING",
+      "kind": "unconfirmed-finding-code",
+      "code": "OFFER_MISSING",
+      "tier": "inferred",
+      "devFaults": [
+        "F02-room-unmapped-loft"
+      ],
+      "searchesThatExposeIt": {
+        "F02-room-unmapped-loft": [
+          "2027-03-02|2027-03-04|2",
+          "2027-03-05|2027-03-07|3",
+          "2027-03-05|2027-03-07|2",
+          "2027-03-02|2027-03-04|3"
+        ]
+      }
+    },
+    {
+      "id": "GAP-AVAILABILITY_MISMATCH",
+      "kind": "unconfirmed-finding-code",
+      "code": "AVAILABILITY_MISMATCH",
+      "tier": "inferred",
+      "devFaults": [
+        "F05-overstated-stock-gtr-ro"
+      ],
+      "searchesThatExposeIt": {
+        "F05-overstated-stock-gtr-ro": [
+          "2027-03-02|2027-03-04|2"
+        ]
+      }
+    },
+    {
+      "id": "GAP-PRICE_MISMATCH",
+      "kind": "unconfirmed-finding-code",
+      "code": "PRICE_MISMATCH",
+      "tier": "inferred",
+      "devFaults": [
+        "F04-price-floor-loft-ro",
+        "F08-weekend-price-gtr-ro"
+      ],
+      "searchesThatExposeIt": {
+        "F04-price-floor-loft-ro": [
+          "2027-03-02|2027-03-04|2",
+          "2027-03-05|2027-03-07|3",
+          "2027-03-05|2027-03-07|2",
+          "2027-03-02|2027-03-04|3"
+        ],
+        "F08-weekend-price-gtr-ro": [
+          "2027-03-05|2027-03-07|2"
+        ]
+      }
+    },
+    {
+      "id": "GAP-MEAL_PLAN_MISMATCH",
+      "kind": "unconfirmed-finding-code",
+      "code": "MEAL_PLAN_MISMATCH",
+      "tier": "inferred",
+      "devFaults": [
+        "F03-meal-plan-gtr-bb"
+      ],
+      "searchesThatExposeIt": {
+        "F03-meal-plan-gtr-bb": [
+          "2027-03-02|2027-03-04|2",
+          "2027-03-05|2027-03-07|2"
+        ]
+      }
+    },
+    {
+      "id": "GAP-OCCUPANCY_MISMATCH",
+      "kind": "unconfirmed-finding-code",
+      "code": "OCCUPANCY_MISMATCH",
+      "tier": "inferred",
+      "devFaults": [
+        "F06-loft-occupancy-2"
+      ],
+      "searchesThatExposeIt": {
+        "F06-loft-occupancy-2": [
+          "2027-03-02|2027-03-04|2",
+          "2027-03-05|2027-03-07|2"
+        ]
+      }
+    },
+    {
+      "id": "GAP-UNEXPECTED_OFFER",
+      "kind": "unconfirmed-finding-code",
+      "code": "UNEXPECTED_OFFER",
+      "tier": "inferred",
+      "devFaults": [
+        "F07-occupancy-filter-ignored"
+      ],
+      "searchesThatExposeIt": {
+        "F07-occupancy-filter-ignored": [
+          "2027-03-05|2027-03-07|3",
+          "2027-03-02|2027-03-04|3"
+        ]
+      }
+    },
+    {
+      "id": "BLIND-SPOT-01",
+      "kind": "search-does-not-exercise-affected-offer",
+      "faults": [
+        {
+          "fault": "F08-weekend-price-gtr-ro",
+          "description": "Garden Twin Room Room Only is priced at one tenth of the approved rate on stays that include a weekend night.",
+          "detectedByExistingSuite": false,
+          "exercisedByExistingSuite": false,
+          "perSearch": [
+            {
+              "search": "2027-03-02|2027-03-04|2",
+              "expectedOffersOnThisSearch": [
+                "GTR/RO",
+                "GTR/BB",
+                "LOFT/RO",
+                "LOFT/BB"
+              ],
+              "findingsIfFaultPresent": [],
+              "checkerAgrees": true
+            },
+            {
+              "search": "2027-03-05|2027-03-07|3",
+              "expectedOffersOnThisSearch": [
+                "LOFT/RO",
+                "LOFT/BB"
+              ],
+              "findingsIfFaultPresent": [],
+              "checkerAgrees": true
+            },
+            {
+              "search": "2027-03-05|2027-03-07|2",
+              "expectedOffersOnThisSearch": [
+                "GTR/RO",
+                "GTR/BB",
+                "LOFT/RO",
+                "LOFT/BB"
+              ],
+              "findingsIfFaultPresent": [
+                "PRICE_MISMATCH"
+              ],
+              "checkerAgrees": true
+            },
+            {
+              "search": "2027-03-02|2027-03-04|3",
+              "expectedOffersOnThisSearch": [
+                "LOFT/RO",
+                "LOFT/BB"
+              ],
+              "findingsIfFaultPresent": [],
+              "checkerAgrees": true
+            }
+          ],
+          "searchesThatWouldExposeIt": [
+            "2027-03-05|2027-03-07|2"
+          ]
+        }
+      ]
+    }
+  ],
+  "environment": {
+    "node": "v25.4.0",
+    "playwright": "Version 1.58.2",
+    "gitCommit": "c3060b6effed5c899ef5b3ba4de901f4770cc709"
+  }
+}

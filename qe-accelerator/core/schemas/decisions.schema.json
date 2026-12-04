@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "qe-accelerator human decisions (separate from evidence)",
+  "description": "Append-only record of human approve/reject decisions about gate-accepted tests. Recording a decision never changes a test, the gate, the fault registry or any evidence file.",
+  "type": "object",
+  "required": ["schemaVersion", "decisions"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "decisions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["test", "decision", "decidedAt", "evidenceSha256"],
+        "properties": {
+          "test": { "type": "string", "description": "Test key as in evidence.accepted" },
+          "decision": { "enum": ["approved", "rejected"] },
+          "decidedAt": { "type": "string", "format": "date-time" },
+          "evidenceSha256": { "type": "string", "description": "Hash of the evidence file the human reviewed, so a decision is bound to specific evidence" },
+          "reviewMinutes": { "type": ["number", "null"], "description": "Only if actually measured; otherwise null" },
+          "note": { "type": "string" }
+        }
+      }
+    }
+  }
+}

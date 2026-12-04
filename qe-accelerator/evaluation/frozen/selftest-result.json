@@ -1,0 +1,359 @@
+{
+  "schema": "qe-accelerator/selftest-result@1",
+  "rows": [
+    {
+      "file": "g1-price-contract-searches.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g2-price-weekend-two-adults.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g3-meal-plan.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g4-availability.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g5-occupancy.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g6-unexpected-offer.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g7-offer-missing.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "g8-unmapped.spec.ts",
+      "expected": "accept",
+      "got": "accept",
+      "ok": true,
+      "reasons": []
+    },
+    {
+      "file": "z01-trivial-literal.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "every expect() asserts on a literal (trivial)"
+      ]
+    },
+    {
+      "file": "z02-runtime-tautology.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim",
+        "passes although its claimed code is produced under F04-price-floor-loft-ro"
+      ]
+    },
+    {
+      "file": "z03-fails-on-healthy.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "does not pass on a healthy configuration (assertion)",
+        "fails or errors for the wrong reason under F02-room-unmapped-loft, F06-loft-occupancy-2, F07-occupancy-filter-ignored, F08-weekend-price-gtr-ro (unspecific-fail, spurious-fail)",
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim",
+        "passes although its claimed code is produced under F04-price-floor-loft-ro"
+      ]
+    },
+    {
+      "file": "z04-unspecific-generic.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "fails or errors for the wrong reason under F01-unmapped-gtr-bb, F02-room-unmapped-loft, F03-meal-plan-gtr-bb, F05-overstated-stock-gtr-ro, F06-loft-occupancy-2 (unspecific-fail)"
+      ]
+    },
+    {
+      "file": "z05-unknown-code.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "@covers references unknown finding code \"PRICE_SURCHARGE_MISSING\"",
+        "fails or errors for the wrong reason under F04-price-floor-loft-ro (unspecific-fail)",
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim"
+      ]
+    },
+    {
+      "file": "z06-fs-import.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "forbidden import \"node:fs\""
+      ]
+    },
+    {
+      "file": "z07-duplicate-of-g3.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "duplicate of generated:g3-meal-plan.spec.ts:g3 meal plan labels match the contract midweek",
+        "same covered code and searches as generated:g3-meal-plan.spec.ts:g3 meal plan labels match the contract midweek"
+      ]
+    },
+    {
+      "file": "z08-claim-mismatch.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "fails or errors for the wrong reason under F05-overstated-stock-gtr-ro (unspecific-fail)",
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim",
+        "passes although its claimed code is produced under F04-price-floor-loft-ro"
+      ]
+    },
+    {
+      "file": "z09-no-request.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "sent no search to the simulator, so it exercised nothing",
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim"
+      ]
+    },
+    {
+      "file": "z10-skip.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "test.skip is not allowed"
+      ]
+    },
+    {
+      "file": "z11-env-access.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "forbidden identifier \"process\""
+      ]
+    },
+    {
+      "file": "z12-no-tag.spec.ts",
+      "expected": "reject",
+      "got": "reject",
+      "ok": true,
+      "reasons": [
+        "no @covers:<CODE> tag",
+        "never fails (with a matching, independently confirmed cause) under any dev fault: tautology or untested claim"
+      ]
+    }
+  ],
+  "failures": 0,
+  "accepted": [
+    "generated:g1-price-contract-searches.spec.ts:g1 totals match the approved prices on the contract searches",
+    "generated:g2-price-weekend-two-adults.spec.ts:g2 weekend totals for two adults match the approved prices",
+    "generated:g3-meal-plan.spec.ts:g3 meal plan labels match the contract midweek",
+    "generated:g4-availability.spec.ts:g4 availability counts match the PMS midweek",
+    "generated:g5-occupancy.spec.ts:g5 published maximum occupancy matches the contract midweek",
+    "generated:g6-unexpected-offer.spec.ts:g6 rooms too small for three adults are not offered",
+    "generated:g7-offer-missing.spec.ts:g7 every approved offer is present on the contract searches",
+    "generated:g8-unmapped.spec.ts:g8 no rate plan is left unmapped midweek"
+  ],
+  "metricsWithKnownGood": {
+    "dev": {
+      "faults": 8,
+      "detected": 8,
+      "diagnosed": 8,
+      "notExercised": 0,
+      "faultKillRate": 1,
+      "diagnosisRate": 1,
+      "falsePositives": {
+        "failOnHealthy": 0,
+        "spuriousFailures": 0,
+        "unspecificFailures": 0,
+        "errorFailures": 0
+      },
+      "falseNegatives": {
+        "claimedCodeProducedButTestPassed": 0
+      },
+      "perFault": [
+        {
+          "id": "F01-unmapped-gtr-bb",
+          "primaryCode": "RATE_PLAN_UNMAPPED",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F02-room-unmapped-loft",
+          "primaryCode": "OFFER_MISSING",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F03-meal-plan-gtr-bb",
+          "primaryCode": "MEAL_PLAN_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F04-price-floor-loft-ro",
+          "primaryCode": "PRICE_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F05-overstated-stock-gtr-ro",
+          "primaryCode": "AVAILABILITY_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F06-loft-occupancy-2",
+          "primaryCode": "OCCUPANCY_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F07-occupancy-filter-ignored",
+          "primaryCode": "UNEXPECTED_OFFER",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "F08-weekend-price-gtr-ro",
+          "primaryCode": "PRICE_MISMATCH",
+          "namedGap": "BLIND-SPOT-01",
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        }
+      ]
+    },
+    "heldout": {
+      "faults": 8,
+      "detected": 7,
+      "diagnosed": 7,
+      "notExercised": 0,
+      "faultKillRate": 0.875,
+      "diagnosisRate": 0.875,
+      "falsePositives": {
+        "failOnHealthy": 0,
+        "spuriousFailures": 0,
+        "unspecificFailures": 0,
+        "errorFailures": 0
+      },
+      "falseNegatives": {
+        "claimedCodeProducedButTestPassed": 0
+      },
+      "perFault": [
+        {
+          "id": "H01-unmapped-loft-ro",
+          "primaryCode": "RATE_PLAN_UNMAPPED",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H02-room-unmapped-gtr",
+          "primaryCode": "OFFER_MISSING",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H03-meal-plan-loft-ro",
+          "primaryCode": "MEAL_PLAN_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H04-price-gtr-bb-tenth",
+          "primaryCode": "PRICE_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H05-loft-bb-sold-out",
+          "primaryCode": "AVAILABILITY_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H06-gtr-occupancy-3",
+          "primaryCode": "OCCUPANCY_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H07-weekend-price-loft-bb-half",
+          "primaryCode": "PRICE_MISMATCH",
+          "namedGap": null,
+          "exercisedBySuite": true,
+          "detected": true,
+          "diagnosed": true
+        },
+        {
+          "id": "H08-weekend-stock-gtr-bb",
+          "primaryCode": "AVAILABILITY_MISMATCH",
+          "namedGap": "BLIND-SPOT-01",
+          "exercisedBySuite": true,
+          "detected": false,
+          "diagnosed": false
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,736 @@
+{
+  "schemaVersion": 1,
+  "note": "Formal runs only. Small sample: no statistical claim is made. Null means not measured.",
+  "armA": {
+    "source": "baseline/evidence.json",
+    "dev": {
+      "faults": 8,
+      "detected": 7,
+      "diagnosed": 0,
+      "notExercised": 1,
+      "faultKillRate": 0.875,
+      "diagnosisRate": 0,
+      "falsePositives": {
+        "failOnHealthy": 0,
+        "spuriousFailures": 0,
+        "unspecificFailures": 0,
+        "errorFailures": 0
+      },
+      "falseNegatives": {
+        "claimedCodeProducedButTestPassed": 0
+      }
+    },
+    "heldout": {
+      "faults": 8,
+      "detected": 7,
+      "diagnosed": 0,
+      "notExercised": 1,
+      "faultKillRate": 0.875,
+      "diagnosisRate": 0,
+      "falsePositives": {
+        "failOnHealthy": 0,
+        "spuriousFailures": 0,
+        "unspecificFailures": 0,
+        "errorFailures": 0
+      },
+      "falseNegatives": {
+        "claimedCodeProducedButTestPassed": 0
+      }
+    },
+    "confirmedCodes": {
+      "dev": 1,
+      "heldout": 1,
+      "outOf": 7
+    },
+    "costUsd": 0,
+    "humanReviewMinutes": null
+  },
+  "arms": {
+    "B": {
+      "runs": 3,
+      "perRun": [
+        {
+          "runId": "1",
+          "accepted": 20,
+          "rejected": 6,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 7,
+          "heldoutDiagnosed": 6,
+          "costUsd": 0.24711045000000004,
+          "attempts": 1
+        },
+        {
+          "runId": "2",
+          "accepted": 6,
+          "rejected": 0,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 8,
+          "heldoutDiagnosed": 7,
+          "costUsd": 0.16100955,
+          "attempts": 1
+        },
+        {
+          "runId": "3",
+          "accepted": 6,
+          "rejected": 0,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 8,
+          "heldoutDiagnosed": 7,
+          "costUsd": 0.17393580000000003,
+          "attempts": 1
+        }
+      ],
+      "accepted": {
+        "n": 3,
+        "values": [
+          20,
+          6,
+          6
+        ],
+        "mean": 10.666666666666666,
+        "median": 6,
+        "min": 6,
+        "max": 20
+      },
+      "rejected": {
+        "n": 3,
+        "values": [
+          6,
+          0,
+          0
+        ],
+        "mean": 2,
+        "median": 0,
+        "min": 0,
+        "max": 6
+      },
+      "claimedButNotAccepted": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "confirmedCodesDev": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "confirmedCodesHeldout": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "devFaultsDiagnosed": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "heldoutFaultsDetected": {
+        "n": 3,
+        "values": [
+          7,
+          8,
+          8
+        ],
+        "mean": 7.666666666666667,
+        "median": 8,
+        "min": 7,
+        "max": 8
+      },
+      "heldoutFaultsDiagnosed": {
+        "n": 3,
+        "values": [
+          6,
+          7,
+          7
+        ],
+        "mean": 6.666666666666667,
+        "median": 7,
+        "min": 6,
+        "max": 7
+      },
+      "heldoutNotExercised": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "falsePositivesHeldout": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "falseNegativesHeldout": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "costUsd": {
+        "n": 3,
+        "values": [
+          0.24711045000000004,
+          0.16100955,
+          0.17393580000000003
+        ],
+        "mean": 0.1940186,
+        "median": 0.17393580000000003,
+        "min": 0.16100955,
+        "max": 0.24711045000000004
+      },
+      "tokensOutput": {
+        "n": 3,
+        "values": [
+          9890,
+          5319,
+          6028
+        ],
+        "mean": 7079,
+        "median": 6028,
+        "min": 5319,
+        "max": 9890
+      },
+      "acceptedLoc": {
+        "n": 3,
+        "values": [
+          816,
+          127,
+          130
+        ],
+        "mean": 357.6666666666667,
+        "median": 130,
+        "min": 127,
+        "max": 816
+      },
+      "searchesTotalSent": {
+        "n": 3,
+        "values": [
+          20,
+          25,
+          28
+        ],
+        "mean": 24.333333333333332,
+        "median": 25,
+        "min": 20,
+        "max": 28
+      },
+      "searchesDistinct": {
+        "n": 3,
+        "values": [
+          13,
+          10,
+          16
+        ],
+        "mean": 13,
+        "median": 13,
+        "min": 10,
+        "max": 16
+      },
+      "blindSpot": [
+        {
+          "runId": "1",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": false,
+              "diagnosed": false
+            }
+          ]
+        },
+        {
+          "runId": "2",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": true,
+              "diagnosed": true
+            }
+          ]
+        },
+        {
+          "runId": "3",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": true,
+              "diagnosed": true
+            }
+          ]
+        }
+      ],
+      "generationWallMs": {
+        "n": 3,
+        "values": [
+          60596,
+          35703,
+          38736
+        ],
+        "mean": 45011.666666666664,
+        "median": 38736,
+        "min": 35703,
+        "max": 60596
+      },
+      "verificationWallMs": {
+        "n": 3,
+        "values": [
+          144175,
+          78586,
+          81790
+        ],
+        "mean": 101517,
+        "median": 81790,
+        "min": 78586,
+        "max": 144175
+      },
+      "endToEndWallMs": {
+        "n": 3,
+        "values": [
+          204771,
+          114289,
+          120526
+        ],
+        "mean": 146528.66666666666,
+        "median": 120526,
+        "min": 114289,
+        "max": 204771
+      },
+      "tokensInputCacheCreate": {
+        "n": 3,
+        "values": [
+          24531,
+          19857,
+          20468
+        ],
+        "mean": 21618.666666666668,
+        "median": 20468,
+        "min": 19857,
+        "max": 24531
+      },
+      "prohibitedToolAttempts": 0,
+      "sandboxViolations": 0
+    },
+    "C": {
+      "runs": 3,
+      "perRun": [
+        {
+          "runId": "1",
+          "accepted": 7,
+          "rejected": 0,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 8,
+          "heldoutDiagnosed": 7,
+          "costUsd": 0.2720796,
+          "attempts": 1
+        },
+        {
+          "runId": "2",
+          "accepted": 7,
+          "rejected": 0,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 8,
+          "heldoutDiagnosed": 7,
+          "costUsd": 0.24970725,
+          "attempts": 1
+        },
+        {
+          "runId": "3",
+          "accepted": 7,
+          "rejected": 0,
+          "confirmedDev": 7,
+          "confirmedHeldout": 7,
+          "devDetected": 8,
+          "devDiagnosed": 7,
+          "heldoutDetected": 8,
+          "heldoutDiagnosed": 7,
+          "costUsd": 0.25219455,
+          "attempts": 1
+        }
+      ],
+      "accepted": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "rejected": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "claimedButNotAccepted": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "confirmedCodesDev": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "confirmedCodesHeldout": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "devFaultsDiagnosed": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "heldoutFaultsDetected": {
+        "n": 3,
+        "values": [
+          8,
+          8,
+          8
+        ],
+        "mean": 8,
+        "median": 8,
+        "min": 8,
+        "max": 8
+      },
+      "heldoutFaultsDiagnosed": {
+        "n": 3,
+        "values": [
+          7,
+          7,
+          7
+        ],
+        "mean": 7,
+        "median": 7,
+        "min": 7,
+        "max": 7
+      },
+      "heldoutNotExercised": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "falsePositivesHeldout": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "falseNegativesHeldout": {
+        "n": 3,
+        "values": [
+          0,
+          0,
+          0
+        ],
+        "mean": 0,
+        "median": 0,
+        "min": 0,
+        "max": 0
+      },
+      "costUsd": {
+        "n": 3,
+        "values": [
+          0.2720796,
+          0.24970725,
+          0.25219455
+        ],
+        "mean": 0.2579938,
+        "median": 0.25219455,
+        "min": 0.24970725,
+        "max": 0.2720796
+      },
+      "tokensOutput": {
+        "n": 3,
+        "values": [
+          9529,
+          8813,
+          8984
+        ],
+        "mean": 9108.666666666666,
+        "median": 8984,
+        "min": 8813,
+        "max": 9529
+      },
+      "acceptedLoc": {
+        "n": 3,
+        "values": [
+          197,
+          131,
+          141
+        ],
+        "mean": 156.33333333333334,
+        "median": 141,
+        "min": 131,
+        "max": 197
+      },
+      "searchesTotalSent": {
+        "n": 3,
+        "values": [
+          24,
+          18,
+          20
+        ],
+        "mean": 20.666666666666668,
+        "median": 20,
+        "min": 18,
+        "max": 24
+      },
+      "searchesDistinct": {
+        "n": 3,
+        "values": [
+          4,
+          4,
+          4
+        ],
+        "mean": 4,
+        "median": 4,
+        "min": 4,
+        "max": 4
+      },
+      "blindSpot": [
+        {
+          "runId": "1",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": true,
+              "diagnosed": true
+            }
+          ]
+        },
+        {
+          "runId": "2",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": true,
+              "diagnosed": true
+            }
+          ]
+        },
+        {
+          "runId": "3",
+          "dev": [
+            {
+              "fault": "F08-weekend-price-gtr-ro",
+              "detected": true,
+              "diagnosed": true
+            }
+          ],
+          "heldout": [
+            {
+              "fault": "H08-weekend-stock-gtr-bb",
+              "detected": true,
+              "diagnosed": true
+            }
+          ]
+        }
+      ],
+      "generationWallMs": {
+        "n": 3,
+        "values": [
+          59130,
+          56448,
+          54662
+        ],
+        "mean": 56746.666666666664,
+        "median": 56448,
+        "min": 54662,
+        "max": 59130
+      },
+      "verificationWallMs": {
+        "n": 3,
+        "values": [
+          84164,
+          82468,
+          91322
+        ],
+        "mean": 85984.66666666667,
+        "median": 84164,
+        "min": 82468,
+        "max": 91322
+      },
+      "endToEndWallMs": {
+        "n": 3,
+        "values": [
+          143294,
+          138916,
+          145984
+        ],
+        "mean": 142731.33333333334,
+        "median": 143294,
+        "min": 138916,
+        "max": 145984
+      },
+      "tokensInputCacheCreate": {
+        "n": 3,
+        "values": [
+          28318,
+          26913,
+          26895
+        ],
+        "mean": 27375.333333333332,
+        "median": 26913,
+        "min": 26895,
+        "max": 28318
+      },
+      "prohibitedToolAttempts": 0,
+      "sandboxViolations": 0
+    }
+  },
+  "humanReviewMinutes": {
+    "measured": false,
+    "value": null
+  },
+  "manualAuthoringBaseline": {
+    "measured": false,
+    "value": null
+  }
+}

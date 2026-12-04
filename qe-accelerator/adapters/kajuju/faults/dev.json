@@ -1,0 +1,163 @@
+{
+  "schema": "qe-accelerator/fault-registry@1",
+  "set": "dev",
+  "visibleToGenerator": true,
+  "faults": [
+    {
+      "id": "F01-unmapped-gtr-bb",
+      "description": "Garden Twin Room / Bed and Breakfast rate plan is not mapped (the original broken profile).",
+      "primaryCode": "RATE_PLAN_UNMAPPED",
+      "ops": [
+        {
+          "op": "unmapRatePlan",
+          "room": "GTR",
+          "ratePlan": "BB"
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "RATE_PLAN_UNMAPPED"
+        ],
+        "weekend-3-adults": []
+      }
+    },
+    {
+      "id": "F02-room-unmapped-loft",
+      "description": "The Loft Suite room type is not mapped, so none of its rate plans reach the OTA.",
+      "primaryCode": "OFFER_MISSING",
+      "ops": [
+        {
+          "op": "unmapRoom",
+          "room": "LOFT"
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "OFFER_MISSING",
+          "OFFER_MISSING"
+        ],
+        "weekend-3-adults": [
+          "OFFER_MISSING",
+          "OFFER_MISSING"
+        ]
+      }
+    },
+    {
+      "id": "F03-meal-plan-gtr-bb",
+      "description": "Garden Twin Room Bed and Breakfast is published to the OTA labelled as room only.",
+      "primaryCode": "MEAL_PLAN_MISMATCH",
+      "ops": [
+        {
+          "op": "mealPlanLabel",
+          "room": "GTR",
+          "ratePlan": "BB",
+          "mealPlan": "room_only"
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "MEAL_PLAN_MISMATCH"
+        ],
+        "weekend-3-adults": []
+      }
+    },
+    {
+      "id": "F04-price-floor-loft-ro",
+      "description": "Loft Suite Room Only is published at a total price of 1 (a USD 1 style price accepted at any season).",
+      "primaryCode": "PRICE_MISMATCH",
+      "ops": [
+        {
+          "op": "priceOverride",
+          "room": "LOFT",
+          "ratePlan": "RO",
+          "totalPrice": 1
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "PRICE_MISMATCH"
+        ],
+        "weekend-3-adults": [
+          "PRICE_MISMATCH"
+        ]
+      }
+    },
+    {
+      "id": "F05-overstated-stock-gtr-ro",
+      "description": "Garden Twin Room Room Only shows 2 available when the PMS can only sell 1 for midweek (stale inventory).",
+      "primaryCode": "AVAILABILITY_MISMATCH",
+      "ops": [
+        {
+          "op": "availabilityOverride",
+          "room": "GTR",
+          "ratePlan": "RO",
+          "available": 2
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "AVAILABILITY_MISMATCH"
+        ],
+        "weekend-3-adults": []
+      }
+    },
+    {
+      "id": "F06-loft-occupancy-2",
+      "description": "The OTA publishes the Loft Suite as sleeping 2 instead of 3.",
+      "primaryCode": "OCCUPANCY_MISMATCH",
+      "ops": [
+        {
+          "op": "occupancyOverride",
+          "room": "LOFT",
+          "maxOccupancy": 2
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [
+          "OCCUPANCY_MISMATCH",
+          "OCCUPANCY_MISMATCH"
+        ],
+        "weekend-3-adults": [
+          "OFFER_MISSING",
+          "OFFER_MISSING"
+        ]
+      }
+    },
+    {
+      "id": "F07-occupancy-filter-ignored",
+      "description": "The OTA ignores the number of adults, so rooms too small for the party are offered.",
+      "primaryCode": "UNEXPECTED_OFFER",
+      "ops": [
+        {
+          "op": "ignoreOccupancyFilter"
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [],
+        "weekend-3-adults": [
+          "UNEXPECTED_OFFER",
+          "UNEXPECTED_OFFER"
+        ]
+      }
+    },
+    {
+      "id": "F08-weekend-price-gtr-ro",
+      "description": "Garden Twin Room Room Only is priced at one tenth of the approved rate on stays that include a weekend night.",
+      "primaryCode": "PRICE_MISMATCH",
+      "ops": [
+        {
+          "op": "priceOverride",
+          "room": "GTR",
+          "ratePlan": "RO",
+          "factor": 0.1,
+          "whenStay": "includes-weekend-night"
+        }
+      ],
+      "expected": {
+        "midweek-2-adults": [],
+        "weekend-3-adults": []
+      },
+      "namedGap": "BLIND-SPOT-01"
+    }
+  ]
+}

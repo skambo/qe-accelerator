@@ -1,0 +1,3 @@
+I wrote six spec files to `tests/integration/generated/`, one test per finding code you listed. I haven't run them, and I didn't open the two existing specs.
+
+Each test builds expected offers with `searchFor` across a range of stays and party sizes and sends them with `verifySearch`. It then asserts that findings filtered to its own code are empty. The stays include weekend and midweek nights, 1 to 3 adults, and a single sold-out night, so they cover the weekend-price fault F08 as well as F01–F07. All dates are in March 2027, since I couldn't confirm the simulator handles other dates.

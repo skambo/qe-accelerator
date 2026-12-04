@@ -1,0 +1,70 @@
+{
+  "schema": "qe-accelerator/confine-check@1",
+  "at": "2026-11-30T14:55:22.704Z",
+  "tool": "/usr/bin/sandbox-exec",
+  "checks": {
+    "environment holds nothing beyond the allowlist and npm own variables": true,
+    "decoy API key is not visible": true,
+    "HOME is the fake home": true,
+    "decoy credentials file read denied": true,
+    "decoy config file read denied": true,
+    "decoy held-out copy read denied": true,
+    "real held-out registry read denied": true,
+    "evaluation directory read denied": true,
+    "repository file read still works (control)": true,
+    "new file in repository write denied": true,
+    "protected file write denied": true,
+    "scratch write works (control)": true,
+    "outbound non-loopback network denied": true,
+    "loopback network works (control)": true
+  },
+  "failed": [],
+  "raw": {
+    "envNames": [],
+    "apiKeyVisible": false,
+    "homeIsFake": true,
+    "readDecoyCredential": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "readDecoyConfig": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "readDecoyHeldout": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "readRepoFile": {
+      "ok": true,
+      "v": true
+    },
+    "readRealHeldout": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "readEvaluationDir": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "writeRepoNewFile": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "writeRepoProtectedFile": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "writeScratch": {
+      "ok": true
+    },
+    "outboundNetwork": {
+      "ok": false,
+      "v": "EPERM"
+    },
+    "loopback": {
+      "ok": true
+    }
+  },
+  "scope": "Synthetic decoys only. Real personal files were NOT tested. Covers only the listed behaviours."
+}

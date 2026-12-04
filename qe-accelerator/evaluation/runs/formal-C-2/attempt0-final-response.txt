@@ -1,0 +1,19 @@
+I wrote seven spec files to `tests/integration/generated/`, one per gap, and returned the manifest. I couldn't run anything, so none of them has been run against a healthy or faulted simulator. I also didn't read the two existing specs. I used the fixtures and checker signatures only.
+
+Each test builds the expected offers with `searchFor`, runs `verifySearch`, and asserts that the findings filtered to its one tagged code are empty.
+
+| File | Gap | Searches |
+|---|---|---|
+| `offer_missing-1.spec.ts` | `GAP-OFFER_MISSING` | all four matrix searches |
+| `availability_mismatch-1.spec.ts` | `GAP-AVAILABILITY_MISMATCH` | midweek 2 adults (the matrix search for this fault), plus weekend 2 and weekend 3 adults |
+| `price_mismatch-1.spec.ts` | `GAP-PRICE_MISMATCH` | midweek 2 adults, weekend 3 adults, midweek 3 adults |
+| `price_mismatch-2.spec.ts` | `BLIND-SPOT-01` | weekend 2 adults only |
+| `meal_plan_mismatch-1.spec.ts` | `GAP-MEAL_PLAN_MISMATCH` | midweek 2 adults and weekend 2 adults (both matrix searches), plus weekend 3 adults |
+| `occupancy_mismatch-1.spec.ts` | `GAP-OCCUPANCY_MISMATCH` | midweek 2 adults and weekend 2 adults |
+| `unexpected_offer-1.spec.ts` | `GAP-UNEXPECTED_OFFER` | weekend 3 adults and midweek 3 adults |
+
+`price_mismatch-2` is the only test for the blind spot. It uses weekend 2 adults, which no existing spec runs. That is the only search where the weekend-only Garden Twin Room price fault (F08) shows up. `price_mismatch-1` deliberately avoids that search so the two tests don't duplicate each other.
+
+I used only the stays and party sizes listed in the matrix. They are the ones where I could confirm each fault shows up.
+
+No gaps were skipped.

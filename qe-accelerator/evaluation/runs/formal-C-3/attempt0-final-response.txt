@@ -1,0 +1,20 @@
+I wrote seven spec files to `tests/integration/generated/`, one for each of the eight gaps except that `PRICE_MISMATCH` has two. I couldn't run anything, so none of the specs has been run against a healthy or faulted simulator. I also didn't read the two existing specs, so I haven't confirmed that none of my searches repeats theirs.
+
+Every test builds its expected offers with `searchFor` and sends them through `verifySearch`. Each then asserts that the findings filtered to its one tagged code are empty.
+
+| File | Gap | Searches (check-in, check-out, adults) |
+|---|---|---|
+| `offer_missing-1.spec.ts` | `GAP-OFFER_MISSING` | 03-02 to 03-04 with 2 and 3 adults; 03-05 to 03-07 with 2 and 3 adults |
+| `availability_mismatch-1.spec.ts` | `GAP-AVAILABILITY_MISMATCH` | the same four |
+| `price_mismatch-1.spec.ts` | `GAP-PRICE_MISMATCH` | 03-02 to 03-04 with 2 and 3 adults; 03-05 to 03-07 with 3 adults |
+| `price_mismatch-2.spec.ts` | `BLIND-SPOT-01` | 03-05 to 03-07 with 2 adults only |
+| `meal_plan_mismatch-1.spec.ts` | `GAP-MEAL_PLAN_MISMATCH` | the same four as `offer_missing-1` |
+| `occupancy_mismatch-1.spec.ts` | `GAP-OCCUPANCY_MISMATCH` | 03-02 to 03-04 and 03-05 to 03-07, both with 2 adults |
+| `unexpected_offer-1.spec.ts` | `GAP-UNEXPECTED_OFFER` | 03-02 to 03-04 and 03-05 to 03-07, both with 3 adults |
+
+- **`price_mismatch-2`:** `BLIND-SPOT-01` has to use the weekend 2-adult search, and the matrix says the existing specs don't use it. It asserts that there are no price findings and that the oracle expects Garden Twin Room offers on that stay.
+- **Why two price tests:** I kept the two `PRICE_MISMATCH` tests on non-overlapping searches so they aren't duplicates.
+- **Why several searches per test:** the extra stays are there so faults I can't see, on other rooms, rate plans or dates, are more likely to show up.
+- **Other codes:** a fault that produces only other codes shouldn't fail a test. For example, F06 gives `OFFER_MISSING` on the weekend 3-adult search, and the occupancy test doesn't send that search.
+
+Nothing was skipped.

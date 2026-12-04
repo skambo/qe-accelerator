@@ -1,0 +1,13 @@
+node_modules/
+test-results/
+playwright-report/
+traces/
+videos/
+*.log
+.env
+.env.*
+.vercel/
+.DS_Store
+dist/
+tests/integration/_gate_run/
+qe-accelerator/evaluation/gate-out/

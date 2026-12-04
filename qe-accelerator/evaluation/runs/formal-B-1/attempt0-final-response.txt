@@ -1,0 +1,1 @@
+I wrote 6 spec files with 26 tests in `tests/integration/generated/`, one file per finding code. I haven't run any of them, and I didn't read the two existing specs. Each test checks a different stay and party size against the oracle (`searchFor`) and asserts that findings filtered to its tagged code are empty.

@@ -1,0 +1,21 @@
+{
+  "type": "object",
+  "required": ["tests", "skipped"],
+  "properties": {
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "covers", "gapId", "searches", "rationale"],
+        "properties": {
+          "file": { "type": "string" },
+          "covers": { "type": "array", "items": { "type": "string" } },
+          "gapId": { "type": "string" },
+          "searches": { "type": "array", "items": { "type": "object", "required": ["checkIn", "checkOut", "adults"], "properties": { "checkIn": { "type": "string" }, "checkOut": { "type": "string" }, "adults": { "type": "integer" } } } },
+          "rationale": { "type": "string" }
+        }
+      }
+    },
+    "skipped": { "type": "array", "items": { "type": "object", "required": ["gapId", "reason"], "properties": { "gapId": { "type": "string" }, "reason": { "type": "string" } } } }
+  }
+}

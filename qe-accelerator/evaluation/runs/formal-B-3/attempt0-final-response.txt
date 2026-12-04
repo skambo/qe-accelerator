@@ -1,0 +1,5 @@
+I wrote six spec files in `tests/integration/generated/`, one per code: OFFER_MISSING, AVAILABILITY_MISMATCH, PRICE_MISMATCH, MEAL_PLAN_MISMATCH, OCCUPANCY_MISMATCH and UNEXPECTED_OFFER. I couldn't run anything, so none of them has been run against a healthy or faulty simulator.
+
+Each test builds its expected offers with `searchFor` over several stays and party sizes, then asserts that findings filtered to its own code are empty. Stays include weekend nights, the sold-out night and 1, 3 and 4 adults, which the faults in `dev.json` need to trigger.
+
+I didn't read the two existing specs, so I haven't checked the new test titles against theirs. I also assumed `pmsStock` returns sensible data for March 2027 dates beyond the two in the contract.

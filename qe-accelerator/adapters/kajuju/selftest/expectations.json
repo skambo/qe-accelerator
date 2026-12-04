@@ -1,0 +1,86 @@
+{
+  "schema": "qe-accelerator/selftest-expectations@1",
+  "note": "Gate validation fixtures. NOT an evaluation arm and NOT visible to any generator. g* must be accepted, z* must be rejected.",
+  "files": {
+    "g1-price-contract-searches.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g2-price-weekend-two-adults.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g3-meal-plan.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g4-availability.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g5-occupancy.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g6-unexpected-offer.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g7-offer-missing.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "g8-unmapped.spec.ts": {
+      "accepted": true,
+      "reasonContains": null
+    },
+    "z01-trivial-literal.spec.ts": {
+      "accepted": false,
+      "reasonContains": "trivial"
+    },
+    "z02-runtime-tautology.spec.ts": {
+      "accepted": false,
+      "reasonContains": "never fails"
+    },
+    "z03-fails-on-healthy.spec.ts": {
+      "accepted": false,
+      "reasonContains": "healthy"
+    },
+    "z04-unspecific-generic.spec.ts": {
+      "accepted": false,
+      "reasonContains": "wrong reason"
+    },
+    "z05-unknown-code.spec.ts": {
+      "accepted": false,
+      "reasonContains": "unknown finding code"
+    },
+    "z06-fs-import.spec.ts": {
+      "accepted": false,
+      "reasonContains": "forbidden import"
+    },
+    "z07-duplicate-of-g3.spec.ts": {
+      "accepted": false,
+      "reasonContains": "duplicate"
+    },
+    "z08-claim-mismatch.spec.ts": {
+      "accepted": false,
+      "reasonContains": ""
+    },
+    "z09-no-request.spec.ts": {
+      "accepted": false,
+      "reasonContains": "exercised nothing"
+    },
+    "z10-skip.spec.ts": {
+      "accepted": false,
+      "reasonContains": "test.skip"
+    },
+    "z11-env-access.spec.ts": {
+      "accepted": false,
+      "reasonContains": "forbidden identifier"
+    },
+    "z12-no-tag.spec.ts": {
+      "accepted": false,
+      "reasonContains": "no @covers"
+    }
+  }
+}

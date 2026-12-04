@@ -1,0 +1,119 @@
+{
+  "note": "Every tool use by the generator, resolved against the real sandbox boundaries. Contents are not stored.",
+  "calls": [
+    {
+      "attempt": 0,
+      "entries": [
+        {
+          "tool": "Read",
+          "target": "qe-accelerator/matrix.json",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Read",
+          "target": "tests/integration/check.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Read",
+          "target": "tests/integration/fixtures.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Read",
+          "target": "tests/integration/support/oracle.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Read",
+          "target": "qe-accelerator/adapters/kajuju/faults/dev.json",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/offer_missing-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/availability_mismatch-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/price_mismatch-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/price_mismatch-2.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/meal_plan_mismatch-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/occupancy_mismatch-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "Write",
+          "target": "tests/integration/generated/unexpected_offer-1.spec.ts",
+          "area": "permitted-area",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        },
+        {
+          "tool": "StructuredOutput",
+          "target": null,
+          "area": "unknown",
+          "status": "succeeded",
+          "prohibited": false,
+          "successfulAccess": false
+        }
+      ],
+      "permitted": 13,
+      "prohibitedAttempts": 0,
+      "prohibitedSucceeded": 0,
+      "prohibitedDenied": 0,
+      "deniedTotal": 0
+    }
+  ]
+}

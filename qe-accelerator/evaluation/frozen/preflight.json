@@ -1,0 +1,961 @@
+{
+  "schema": "qe-accelerator/preflight@1",
+  "ok": true,
+  "faults": 16,
+  "cells": 68,
+  "problems": [],
+  "cells_detail": [
+    {
+      "fault": "healthy",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "healthy",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "healthy",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "healthy",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F01-unmapped-gtr-bb",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "F01-unmapped-gtr-bb",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F01-unmapped-gtr-bb",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "F01-unmapped-gtr-bb",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F02-room-unmapped-loft",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F02-room-unmapped-loft",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F02-room-unmapped-loft",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F02-room-unmapped-loft",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F03-meal-plan-gtr-bb",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F03-meal-plan-gtr-bb",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F03-meal-plan-gtr-bb",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F03-meal-plan-gtr-bb",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F04-price-floor-loft-ro",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F04-price-floor-loft-ro",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F04-price-floor-loft-ro",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F04-price-floor-loft-ro",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F05-overstated-stock-gtr-ro",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F05-overstated-stock-gtr-ro",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F05-overstated-stock-gtr-ro",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F05-overstated-stock-gtr-ro",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F06-loft-occupancy-2",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ],
+      "checker": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F06-loft-occupancy-2",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F06-loft-occupancy-2",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ],
+      "checker": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F06-loft-occupancy-2",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "F07-occupancy-filter-ignored",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F07-occupancy-filter-ignored",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ],
+      "checker": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ]
+    },
+    {
+      "fault": "F07-occupancy-filter-ignored",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F07-occupancy-filter-ignored",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ],
+      "checker": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ]
+    },
+    {
+      "fault": "F08-weekend-price-gtr-ro",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F08-weekend-price-gtr-ro",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "F08-weekend-price-gtr-ro",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "F08-weekend-price-gtr-ro",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H01-unmapped-loft-ro",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "H01-unmapped-loft-ro",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "H01-unmapped-loft-ro",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "H01-unmapped-loft-ro",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "RATE_PLAN_UNMAPPED"
+      ],
+      "checker": [
+        "RATE_PLAN_UNMAPPED"
+      ]
+    },
+    {
+      "fault": "H02-room-unmapped-gtr",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "H02-room-unmapped-gtr",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H02-room-unmapped-gtr",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ],
+      "checker": [
+        "OFFER_MISSING",
+        "OFFER_MISSING"
+      ]
+    },
+    {
+      "fault": "H02-room-unmapped-gtr",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H03-meal-plan-loft-ro",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H03-meal-plan-loft-ro",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H03-meal-plan-loft-ro",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H03-meal-plan-loft-ro",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "MEAL_PLAN_MISMATCH"
+      ],
+      "checker": [
+        "MEAL_PLAN_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H04-price-gtr-bb-tenth",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H04-price-gtr-bb-tenth",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H04-price-gtr-bb-tenth",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H04-price-gtr-bb-tenth",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H05-loft-bb-sold-out",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H05-loft-bb-sold-out",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H05-loft-bb-sold-out",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H05-loft-bb-sold-out",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H06-gtr-occupancy-3",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ],
+      "checker": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H06-gtr-occupancy-3",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ],
+      "checker": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ]
+    },
+    {
+      "fault": "H06-gtr-occupancy-3",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ],
+      "checker": [
+        "OCCUPANCY_MISMATCH",
+        "OCCUPANCY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H06-gtr-occupancy-3",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ],
+      "checker": [
+        "UNEXPECTED_OFFER",
+        "UNEXPECTED_OFFER"
+      ]
+    },
+    {
+      "fault": "H07-weekend-price-loft-bb-half",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H07-weekend-price-loft-bb-half",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H07-weekend-price-loft-bb-half",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "PRICE_MISMATCH"
+      ],
+      "checker": [
+        "PRICE_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H07-weekend-price-loft-bb-half",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H08-weekend-stock-gtr-bb",
+      "search": "2027-03-02|2027-03-04|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H08-weekend-stock-gtr-bb",
+      "search": "2027-03-05|2027-03-07|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    },
+    {
+      "fault": "H08-weekend-stock-gtr-bb",
+      "search": "2027-03-05|2027-03-07|2",
+      "expectedOffers": [
+        "GTR/RO",
+        "GTR/BB",
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [
+        "AVAILABILITY_MISMATCH"
+      ],
+      "checker": [
+        "AVAILABILITY_MISMATCH"
+      ]
+    },
+    {
+      "fault": "H08-weekend-stock-gtr-bb",
+      "search": "2027-03-02|2027-03-04|3",
+      "expectedOffers": [
+        "LOFT/RO",
+        "LOFT/BB"
+      ],
+      "model": [],
+      "checker": []
+    }
+  ]
+}
